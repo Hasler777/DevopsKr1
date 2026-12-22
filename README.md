@@ -22,3 +22,7 @@
 python3 -m pip install pytest
 python3 -m pytest
 ```
+
+## Упражнения по Git
+
+В работе №3 ветки `main` и `practice-03/mirror` получают один и тот же коммит в одном репозитории. Для локальной проверки заголовков коммитов выполните `git config --local core.hooksPath .githooks`.
