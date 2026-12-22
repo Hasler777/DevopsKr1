@@ -11,7 +11,7 @@
 | №3. История Git | [Калькулятор](calculator.py) · [Примеры](README_CALC.md) · [Подготовка к контрольной](kr_prep.md) |
 | №4. Контрольная работа №1 | [Валидатор](validator.py) · [Тесты](test/test_validator.py) · [PR №1](https://github.com/Hasler777/DevopsKr1/pull/1) |
 
-[Отчёты и история Git](reports/) · [Утилита проверки контактов](practice-02/)
+[Единый отчёт по практикам 1–4 (Word)](reports/DevOps-KR1-Krutov-1-4.docx) · [История Git](reports/) · [Утилита проверки контактов](practice-02/)
 
 ## Стек и проверка
 
